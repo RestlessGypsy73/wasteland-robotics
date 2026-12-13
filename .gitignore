@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+
+# CAD backups and lock files
+*.bak
+*.fcbak
+*.FCBak
+*.fcstd1
+*.FCStd1
+~$*
+*.dwl
+*.dwl2
+*.autosave
+*.blend1
+_autosave-*
+
+# Slicer temporary files (PrusaSlicer, OrcaSlicer, Bambu Studio, Cura)
+*.tmp
+*.temp
+*.gcode.tmp
+*.bgcode.tmp
+*.gcode.bak
+*.bgcode.bak
+*.3mf.bak
+*.3mf.lock
+*.stl.tmp
+*.step.tmp
+*~
+.#*
